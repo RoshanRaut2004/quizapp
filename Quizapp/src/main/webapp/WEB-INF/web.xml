@@ -1,0 +1,48 @@
+<web-app>
+
+  <servlet>
+    <servlet-name>AddQuestionServlet</servlet-name>
+    <servlet-class>com.quiz.controller.AddQuestionServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddQuestionServlet</servlet-name>
+    <url-pattern>/AddQuestionServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ListQuestionServlet</servlet-name>
+    <servlet-class>com.quiz.controller.ListQuestionServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ListQuestionServlet</servlet-name>
+    <url-pattern>/ListQuestionServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>EditQuestionServlet</servlet-name>
+    <servlet-class>com.quiz.controller.EditQuestionServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>EditQuestionServlet</servlet-name>
+    <url-pattern>/EditQuestionServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>UpdateQuestionServlet</servlet-name>
+    <servlet-class>com.quiz.controller.UpdateQuestionServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>UpdateQuestionServlet</servlet-name>
+    <url-pattern>/UpdateQuestionServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DeleteQuestionServlet</servlet-name>
+    <servlet-class>com.quiz.controller.DeleteQuestionServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DeleteQuestionServlet</servlet-name>
+    <url-pattern>/DeleteQuestionServlet</url-pattern>
+  </servlet-mapping>
+
+</web-app>
